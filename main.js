@@ -147,3 +147,8 @@ console.log("Сумма", x1 + y1);
 console.log("Разность", x1 - y1);
 console.log("Произведение", x1 * y1);
 console.log("Деление", x1 / y1);
+
+let a2 = 10;
+let b2 = 2;
+console.log("Сумма", a2 + b2);
+console.log("Произведение", a2 * b2);
