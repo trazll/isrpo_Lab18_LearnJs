@@ -5,7 +5,7 @@ let isStudent = true;
 
 console.log("Name: ", name);
 console.log("Age: ", age);
-console.log("Is student: ", isStudent)
+console.log("Is student: ", isStudent);
 
 let value = 10;
 console.log(value);
@@ -31,26 +31,26 @@ let y = undefined;
 let userData = null;
 let id = Symbol("id");
 let person = {
-    name: "Станислав",
-    age: 30,
-    isStudent: false,
-    sayHello: function () {
-        console.log("Привет!");
-    },
+  name: "Станислав",
+  age: 30,
+  isStudent: false,
+  sayHello: function () {
+    console.log("Привет!");
+  },
 };
 
-console.log(person.name)
+console.log(person.name);
 
 let fruits = ["яблоко", "банан", "апельсин"];
-let numbers = [1, 2, 3, 4 , 5];
+let numbers = [1, 2, 3, 4, 5];
 let mixed = ["текст", 42, true, null];
 
 function sum(a, b) {
-    return a + b;
+  return a + b;
 }
 
 let multiply = function (x, y) {
-    return x * y
+  return x * y;
 };
 
 console.log(sum(5, 3));
@@ -77,3 +77,66 @@ persons.age = 50;
 persons.city = "Volgograd";
 console.log(persons);
 person = { name: "Stas" };
+
+console.log(typeof "текст");
+console.log(typeof 42);
+console.log(typeof true);
+console.log(typeof undefined);
+console.log(typeof null);
+console.log(typeof {});
+console.log(typeof []);
+console.log(typeof function () {});
+
+let numberX = null;
+console.log(numberX === null);
+
+let newPrice = 15;
+console.log("Значение", newPrice);
+console.log("Тип", typeof newPrice);
+newPrice = "asd";
+console.log("Значение", newPrice);
+console.log("Тип", typeof newPrice);
+
+let num = 42;
+let str = String(num);
+let str2 = num.toString();
+let str3 = "" + num;
+
+let strNum = "123";
+let int = Number(strNum);
+let int2 = parseIng("42.5");
+let float = parseFloat("3.14");
+let int3 = +"99";
+
+let bool1 = Boolean(1);
+let bool2 = !!1;
+let bool3 = Boolean(0);
+let bool4 = Boolean("");
+
+console.log("5" + 3);
+console.log("5" - 3);
+console.log("5" * "2");
+console.log(true + 1);
+console.log(false + 1);
+console.log(null + 1);
+console.log(undefined + 1);
+
+console.log(5 == "5");
+console.log(5 === "5");
+console.log(0 == false);
+console.log(0 === false);
+console.log(null == undefined);
+console.log(null === undefined);
+
+let obj1 = { name: "John" };
+let obj2 = { name: "John" };
+
+console.log(obj1 == obj2);
+console.log(obj1 == obj2);
+
+let obj3 = obj1;
+console.log(obj1 === obj3);
+
+let arr1 = [1, 2, 3];
+let arr2 = [1, 2, 3];
+console.log(arr1 === arr2);
