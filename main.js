@@ -191,24 +191,55 @@ console.log(a3 === b3);
 
 let day = 3;
 switch (day) {
-  case 1: console.log("Понедельник"); break;
-  case 2: console.log("Вторник"); break;
-  case 3: console.log("Среда"); break;
-  default: console.log("Неизвестный день");
+  case 1:
+    console.log("Понедельник");
+    break;
+  case 2:
+    console.log("Вторник");
+    break;
+  case 3:
+    console.log("Среда");
+    break;
+  default:
+    console.log("Неизвестный день");
 }
 
 let monthNumber = 12;
 switch (month) {
-  case 1: console.log("Январь"); break
-  case 2: console.log("Февраль"); break
-  case 3: console.log("Март"); break
-  case 4: console.log("Апрель"); break
-  case 5: console.log("Май"); break
-  case 6: console.log("Июнь"); break
-  case 7: console.log("Июль"); break
-  case 8: console.log("Август"); break
-  case 9: console.log("Сентябрь"); break
-  case 10: console.log("Октябрь"); break
-  case 11: console.log("Ноябрь"); break
-  case 12: console.log("Декабрь"); break
+  case 1:
+    console.log("Январь");
+    break;
+  case 2:
+    console.log("Февраль");
+    break;
+  case 3:
+    console.log("Март");
+    break;
+  case 4:
+    console.log("Апрель");
+    break;
+  case 5:
+    console.log("Май");
+    break;
+  case 6:
+    console.log("Июнь");
+    break;
+  case 7:
+    console.log("Июль");
+    break;
+  case 8:
+    console.log("Август");
+    break;
+  case 9:
+    console.log("Сентябрь");
+    break;
+  case 10:
+    console.log("Октябрь");
+    break;
+  case 11:
+    console.log("Ноябрь");
+    break;
+  case 12:
+    console.log("Декабрь");
+    break;
 }
